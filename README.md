@@ -200,17 +200,24 @@ An experimental concept for a futuristic personal AI assistant with voice intera
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dipankarbishai13&bg_color=0D1117&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&area_color=581C87&hide_border=true&custom_title=Development%20Activity" alt="Contribution Graph" />
+<a href="https://github.com/Dipankarbishai13">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dipankarbishai13&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
+</a>
+
+[![View Activity](https://img.shields.io/badge/VIEW-CONTRIBUTION_HISTORY-8B5CF6?style=for-the-badge&logo=github)](https://github.com/Dipankarbishai13#contribution-activity)
 
 </div>
 
 ---
-
 ## 🏆 07 / GitHub Achievements
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Dipankarbishai13&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6" alt="GitHub Trophies" />
+[![Achievements](https://img.shields.io/badge/GITHUB-ACHIEVEMENTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dipankarbishai13?tab=achievements)
+
+[![Repositories](https://img.shields.io/badge/EXPLORE-REPOSITORIES-00B8D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dipankarbishai13?tab=repositories)
+
+**Every contribution is a step toward something greater.**
 
 </div>
 
@@ -223,8 +230,14 @@ An experimental concept for a futuristic personal AI assistant with voice intera
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dipankarbishai13/Dipankarbishai13/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dipankarbishai13/Dipankarbishai13/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Dipankarbishai13/Dipankarbishai13/output/github-contribution-grid-snake-dark.svg" />
+  <img width="100%" alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Dipankarbishai13/Dipankarbishai13/output/github-contribution-grid-snake-dark.svg" />
 </picture>
+
+<br/>
+
+![Update Frequency](https://img.shields.io/badge/AUTO_UPDATE-EVERY_6_HOURS-8B5CF6?style=for-the-badge&logo=githubactions&logoColor=white)
+
+*Automatically generated from my GitHub contribution history.*
 
 </div>
 
